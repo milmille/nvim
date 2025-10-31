@@ -1,6 +1,9 @@
 return {
    "neovim/nvim-lspconfig",
-   dependencies = { 'saghen/blink.cmp' },
+   dependencies = {
+      'saghen/blink.cmp',
+      'j-hui/fidget.nvim'
+   },
    config = function()
       vim.lsp.config('lua_ls', {
          on_init = function(client)

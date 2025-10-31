@@ -38,3 +38,5 @@ vim.keymap.set('n', '<Esc>', '<cmd>nohlsearch<CR>')
 
 -- source this file
 vim.keymap.set("n", "<space><space>x", "<cmd>source %<CR>")
+
+vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float, { desc = 'Show diagnostic [E]rror messages' })
